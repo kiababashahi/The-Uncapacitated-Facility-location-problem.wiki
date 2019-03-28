@@ -1,7 +1,9 @@
 
 The objective of this project was to solve the The-Uncapacitated-Facility-location-problem(UFLP) via the Lagranian relaxation technique. The reader who is not familiar with Lagrangian relaxations is referred to the book:" Integer Programming" by Laurence A.Wolsey
 
+@copyright statement: 
 I have used some parts of the code of professor Ivan Contreras who was teaching this course in this project. ( mostly for the heuristic class.) 
+
 Problem statement: 
 
 A company wants to open "n" facility sites to support "m" customers by paying the minimum amount of price possible. The final price that the company has to pay is affected by two other costs: The cost of opening a facility "j" which is indicated by "f_j" and the cost of serving customer "i" through facility "j" which is indicated by "c_ij".
